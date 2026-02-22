@@ -1,0 +1,12 @@
+{
+  "name": "passgen",
+  "version": "0.1.0",
+  "description": "Secure password generator CLI",
+  "bin": {
+    "passgen": "./passgen.js"
+  },
+  "main": "passgen.js",
+  "keywords": ["password", "generator", "security", "cli"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
